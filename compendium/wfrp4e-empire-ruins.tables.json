@@ -1,425 +1,425 @@
 {
-	"label": "Tables (Empire in Ruins)",
-	"entries": {
-		"Complications During the Second Attack": {
-			"name": "Complications During the Second Attack",
-			"results": {
-				"1-42": {
-					"description": "A Son of Ulric charges into combat with a randomly selected Character in the area. The Son of Ulric derives the benefits from charging and may also benefit from outnumbering the Character if they are already engaged."
-				},
-				"88-92": {
-					"description": "@UUID[Actor.0Z49f8xUPns5OkTA]{Baron Heinrich} receives a critical hit that requires him to retire from the fight and seek medical attention."
-				},
-				"93-97": {
-					"description": "@UUID[Actor.RSmsdG8PqbyKnxlL]{High Capitular Volkmar} receives a critical hit that requires him to retire from the fight and seek medical attention."
-				},
-				"98-100": {
-					"description": "Weregardt Schlupmann charges into combat with a randomly selected Character in the area. Weregardt derives the benefits from charging and may also benefit from outnumbering the Character if they are already engaged. If Weregardt is dead the attacker is a regular Son of Ulric."
-				},
-				"43-67": {
-					"description": "A Knight of the Fiery Heart is slain."
-				},
-				"68-82": {
-					"description": "A Knight of the White Wolf is slain."
-				},
-				"83-87": {
-					"description": "@UUID[Actor.LzkGSosXU59kwBIV]{Veiran Thugenheim} receives a critical hit that requires him to retire from the fight and seek medical attention."
-				}
-			}
-		},
-		"Random Caster": {
-			"name": "Random Caster",
-			"results": {
-				"1-5": {
-					"description": "<p>@UUID[JournalEntry.YBVrpUHEjohB1H4f.JournalEntryPage.SCijiCw628GLE2pT#petty-spells]{Petty}</p>"
-				},
-				"6-10": {
-					"description": "<p>@UUID[JournalEntry.YBVrpUHEjohB1H4f.JournalEntryPage.SCijiCw628GLE2pT#arcane-spells]{Arcane}</p>"
-				},
-				"11-15": {
-					"description": "<p>@UUID[JournalEntry.YBVrpUHEjohB1H4f.JournalEntryPage.SCijiCw628GLE2pT#the-lore-of-beasts]{Beasts}</p>"
-				},
-				"16-20": {
-					"description": "<p>@UUID[JournalEntry.YBVrpUHEjohB1H4f.JournalEntryPage.SCijiCw628GLE2pT#the-lore-of-death]{Death}</p>"
-				},
-				"21-25": {
-					"description": "<p>@UUID[JournalEntry.YBVrpUHEjohB1H4f.JournalEntryPage.SCijiCw628GLE2pT#the-lore-of-fire]{Fire}</p>"
-				},
-				"26-30": {
-					"description": "<p>@UUID[JournalEntry.YBVrpUHEjohB1H4f.JournalEntryPage.SCijiCw628GLE2pT#the-lore-of-heavens]{Heavens}</p>"
-				},
-				"31-35": {
-					"description": "<p>@UUID[JournalEntry.YBVrpUHEjohB1H4f.JournalEntryPage.SCijiCw628GLE2pT#the-lore-of-metal]{Metal}</p>"
-				},
-				"36-40": {
-					"description": "<p>@UUID[JournalEntry.YBVrpUHEjohB1H4f.JournalEntryPage.SCijiCw628GLE2pT#the-lore-of-life]{Life}</p>"
-				},
-				"41-45": {
-					"description": "<p>@UUID[JournalEntry.YBVrpUHEjohB1H4f.JournalEntryPage.SCijiCw628GLE2pT#the-lore-of-light]{Light}</p>"
-				},
-				"46-50": {
-					"description": "<p>@UUID[JournalEntry.YBVrpUHEjohB1H4f.JournalEntryPage.SCijiCw628GLE2pT#the-lore-of-shadow]{Shadow}</p>"
-				},
-				"51-55": {
-					"description": "<p>@UUID[JournalEntry.YBVrpUHEjohB1H4f.JournalEntryPage.SCijiCw628GLE2pT#the-lore-of-hedgecraft]{Hedgecraft}</p>"
-				},
-				"56-60": {
-					"description": "<p>@UUID[JournalEntry.YBVrpUHEjohB1H4f.JournalEntryPage.SCijiCw628GLE2pT#the-lore-of-witchcraft]{Witchcraft}</p>"
-				},
-				"61-65": {
-					"description": "<p>@UUID[JournalEntry.YBVrpUHEjohB1H4f.JournalEntryPage.SCijiCw628GLE2pT#the-lore-of-daemonology]{Daemonology}</p>"
-				},
-				"66-70": {
-					"description": "<p>@UUID[JournalEntry.YBVrpUHEjohB1H4f.JournalEntryPage.SCijiCw628GLE2pT#the-lore-of-necromancy]{Necromancy}</p>"
-				},
-				"71-79": {
-					"description": "<p>@UUID[JournalEntry.gX4TCKy0TPwS68ba.JournalEntryPage.MOIADJ2A0ZOzDGEp]{Slaanesh}</p>"
-				},
-				"80-95": {
-					"description": "<p>@UUID[JournalEntry.IZVgB7zmTm4rK2yJ.JournalEntryPage.6aHizetwTRbkMZ7W#the-lore-of-tzeentch]{Lore of Tzeentch}</p>"
-				},
-				"96-100": {
-					"description": "GM's Choice"
-				}
-			}
-		},
-		"Dirigible Locations - Rear": {
-			"name": "Dirigible Locations - Rear",
-			"results": {
-				"1-50": {
-					"description": "Engine"
-				},
-				"51-60": {
-					"description": "Dcek"
-				},
-				"61-70": {
-					"description": "Hull"
-				},
-				"71-100": {
-					"description": "Balloon"
-				}
-			}
-		},
-		"Complications During the Third Attack": {
-			"name": "Complications During the Third Attack",
-			"results": {
-				"1-42": {
-					"description": "A Son of Ulric charges into combat with a randomly selected Character in the area. The Son of Ulric derives the benefits from charging and may also benefit from outnumbering the Character if they are already engaged."
-				},
-				"43-67": {
-					"description": "A Knight of the Fiery Heart is slain."
-				},
-				"68-82": {
-					"description": "A Knight of the White Wolf is slain."
-				},
-				"83-89": {
-					"description": "Ar-Ulric is grappled to the ground, his white wolf pelt is ripped from him and flung into the mud outside the temple."
-				},
-				"88-95": {
-					"description": "Grand Theogonist Yorri XV receives a randomly generated critical hit."
-				},
-				"96-100": {
-					"description": "Beate Moser charges into combat with a randomly selected Character in the area. Beate derives the benefits from charging and may also benefit from outnumbering the Character if they are already engaged. If Beate is dead the attacker is a regular Son of Ulric."
-				}
-			}
-		},
-		"Eating Purple Caps": {
-			"name": "Eating Purple Caps",
-			"description": "These mushrooms are tainted by the magic emanating from the cave and eating them grants powerful visions of the past and future. Within d10 turns of consuming a Purple Cap the Character needs to make a test as if they had consumed a Piece or Weirdroot. If they succumb their eyesight dims and they see colourful patterns swirling through the air around them, reminiscent of Cacklespit’s paintings. Vague shapes, almost like lifeforms, swim through the air. Gradually, the Character begins to experience vivid visions.",
-			"results": {
-				"1-10": {
-					"description": "<p><strong>The First Ones.</strong> The world is ice. Glowing figures of light descend into the gorge and everything begins to melt.</p>"
-				},
-				"11-20": {
-					"description": "<p><strong>Weary wanderers.</strong> An endless line of Dwarfs troops through the gorge towards the Character, clad in golden armour. They are tired and as they march, they slowly sink into the ground. There is an overwhelming air of melancholy.</p>"
-				},
-				"21-30": {
-					"description": "<p><strong>The Final Battle Begins.</strong> Sigmar strides wearily through the Lower Gorge accompanied by a wolf and a boar. A winged figure looms above him and he raises his hammer. The Character feels hot and agitated.</p>"
-				},
-				"31-40": {
-					"description": "<p><strong>Shadows Return.</strong> The Character is back in @UUID[Compendium.wfrp4e-eis.journals.ro7SIltM899Ogrk8]{Bogenhafen}, part of @UUID[Compendium.wfrp4e-eis.actors.LG5qATEIFPE9bezB]{Teugen’s} ritual. They know what’s about to happen, but they can’t stop it. Everything happens as it did before, but the ritual is prevented by the Character chanting a prayer to Sigmar. Teugen dies in a holy light. (<em>note, if the Character did not participate in Enemy In Shadows, reroll this vision</em>)</p>"
-				},
-				"41-50": {
-					"description": "<p><strong>The Great Green</strong>. The Character finds themselves transported to an endless rocky plain, filled with orcs and goblins fighting. Above these greenskins, two huge orcs loom in the sky, having their own fist fight. One of the figures (Mork… or perhaps Gork) notices the Character, leans down and flicks them away with a massive finger. ‘ZOG OFF HUMIE. DIS AIN’T FER YOU’, he bellows.</p>"
-				},
-				"51-60": {
-					"description": "<p><strong>Taking flight</strong>. Hordes of Madcraw Goblins surge up the gorge like a green tide which washes over the Character. As they pass, each one grows a pair of black greasy wings and flies south.</p>"
-				},
-				"61-70": {
-					"description": "<p><strong>The Return</strong>. The Character looks up the gorge towards the waterfall and sees themselves and the rest of the party returning from the cave. They look haunted and slightly hysterical.</p>"
-				},
-				"71-80": {
-					"description": "<p><strong>The Watchers</strong>. Nine inhuman eyes appear burning in the sky, each one distinct from the others. They spin in a circle and the Character becomes dizzy and ecstatic.</p>"
-				},
-				"81-90": {
-					"description": "<p><strong>The Folded World</strong>. The Character stands still as his compatriots fold into themselves like paper. The gorge folds up, the sky folds up and they are left alone in a void. A voice speaks to them from nothingness, ‘It is in balance.’</p>"
-				},
-				"91-100": {
-					"description": "<p><strong>Altdorf Aflame</strong>. The Character feels themselves shoot up into the air and hover over Altdorf. Purple and pink tentacles spread across the city, originating in the @UUID[Compendium.wfrp4e-altdorf.journals.cDOlXEpTvnuaOJ0P.JournalEntryPage.TwV8JKaTUnfo3ipT]{Cathedral of Sigmar}.</p>"
-				}
-			}
-		},
-		"Footsteps": {
-			"name": "Footsteps",
-			"results": {
-				"1-45": {
-					"description": "Junior Servant"
-				},
-				"46-60": {
-					"description": "Senior Servant"
-				},
-				"61-80": {
-					"description": "Patrolling Knight"
-				},
-				"81-96": {
-					"description": "Pair of Patrolling Knights"
-				},
-				"97-99": {
-					"description": "One of the resident Nine Eyes"
-				},
-				"100-100": {
-					"name": "Wolfgang Holswig-Abenhauer"
-				}
-			}
-		},
-		"Spell Syphon": {
-			"name": "Spell Syphon",
-			"results": {
-				"1-2": {
-					"description": "<b>No Effect</b>: The magical energies boil off in a harmless but spectacular flare of energy."
-				},
-				"3-7": {
-					"description": "<b>Spell Syphoned</b>: The Blue Scribes cast the spell instead of the caster. This is in addition to any spell they might cast this round."
-				},
-				"8-9": {
-					"description": "<b>Spell Mirrored</b>: Both the caster and the Blue Scribes cast the spell. The Blue Scribes may cast an additional spell this round."
-				},
-				"10-10": {
-					"description": "<b>Power Spill</b>: The spells energies are fatally disrupted. Both the caster and the Blue Scribes find themselves at the centre of a Blast 5, Damage 6 explosion."
-				}
-			}
-		},
-		"Escaping Streissen": {
-			"name": "Escaping Streissen",
-			"results": {
-				"1-25": {
-					"description": "A woman opens her front door and sees the Characters. <i>“Ere Larrs, these are the criminals they’re looking for.’</i> She is not minded to help Leitdorf ’s troops and closes the door if they do not insult her in any way."
-				},
-				"26-50": {
-					"description": "The Characters see a young Priest of Morr using ashes on his thumb to draw a raven on the forehead of a dead body. He nods to them and does not shout any warning."
-				},
-				"51-75": {
-					"description": "Town Criers start to declare that if the Characters do not surrender by the stroke on the next hour then a townsperson will be executed for each of them."
-				},
-				"76-100": {
-					"description": "Firewood is taken on to the battlements and small fires are lit to illuminate the walls and make it more difficult for the Characters to escape that way."
-				}
-			}
-		},
-		"Wind Table (Empire in Ruins)": {
-			"name": "Wind Table (Empire in Ruins)",
-			"results": {
-				"1-3": {
-					"description": "<b>Calm Tailwind</b>"
-				},
-				"4-7": {
-					"description": "<b>Calm Sidewind</b>"
-				},
-				"8-10": {
-					"description": "<b>Calm Headwind</b>"
-				},
-				"11-13": {
-					"description": "<b>Light Tailwind</b>: Movement Speed: +5%"
-				},
-				"14-17": {
-					"description": "<b>Light Sidewind</b>: No Modifiers"
-				},
-				"18-20": {
-					"description": "<b>Light Headwind</b>: Movement Speed: -5%"
-				},
-				"21-23": {
-					"description": "<b>Bracing Tailwind</b>: Movement Speed: +10%"
-				},
-				"24-27": {
-					"description": "<b>Bracing Sidewind</b>: Movement Speed: +5%<br />The movement increase shown can only be achieved through tacking, which requires a successful <b>Sail</b> Test."
-				},
-				"28-30": {
-					"description": "<b>Bracing Headwind</b>: Movement Speed: -10%"
-				},
-				"31-33": {
-					"description": "<b>Strong Tailwind</b>: Movement Speed: +20%"
-				},
-				"34-37": {
-					"description": "<b>Strong Sidewind</b>: Movement Speed: +10%<br />The movement increase shown can only be achieved through tacking, which requires a successful <b>Sail</b> Test."
-				},
-				"38-40": {
-					"description": "<b>Strong Headwind</b>: Movement Speed: -20%"
-				},
-				"41-43": {
-					"description": "<b>Very Strong Tailwind</b>: Movement Speed: +25%"
-				},
-				"44-47": {
-					"description": "<b>Very Strong Sidewind</b>: A successful Sail Test must be taken in order to land the balloon and disassemble its more fragile components before it is damaged by the high winds. If the balloon cannot land a successful <b>Difficult (–10) Sail</b> Test must be attempted to steer the balloon in such a way that it does not suffer damage. If the test is failed, roll on the @Table[dirigible-locations-side]{Balloon Hit Location} Chart and apply a Critical Hit to the location in question. The dirigible also loses [[/r 2d10 # Feet of Altidute Loss]] feet of altitude. This problem can be mitigated by turning the dirigible so that the wind is behind it, but this will mean the dirigible speeds off in that direction until the winds die down."
-				},
-				"48-50": {
-					"description": "<b>Very Strong Headwind</b>: A successful Sail Test must be taken in order to land the balloon and disassemble its more fragile components before it is damaged by the high winds. If the balloon cannot land a successful <b>Difficult (–10) Sail</b> Test must be attempted to steer the balloon in such a way that it does not suffer damage. If the test is failed, roll on the @Table[dirigible-locations-front]{Balloon Hit Location} Chart and apply a Critical Hit to the location in question. The dirigible also loses [[/r 2d10 # Feet of Altitude Loss]] feet of altitude. This problem can be mitigated by turning the dirigible so that the wind is behind it, but this will mean the dirigible speeds off in that direction until the winds die down."
-				}
-			}
-		},
-		"Random Undead": {
-			"name": "Random Undead",
-			"results": {
-				"1-30": {
-					"description": "[[1d10]] @UUID[Compendium.wfrp4e-core.actors.Mt5JAoOSaEH1PdcP]{Skeletons}"
-				},
-				"31-35": {
-					"description": "[[2d10]] @UUID[Compendium.wfrp4e-core.actors.Mt5JAoOSaEH1PdcP]{Skeletons}"
-				},
-				"36-40": {
-					"description": "[[1d10]] @UUID[Compendium.wfrp4e-horned-rat.actors.FRS2PzhU3H98XfTX]{Flying Death Skulls}"
-				},
-				"41-45": {
-					"description": "3 @UUID[Compendium.wfrp4e-horned-rat.actors.KE2xU8UltLaCnulO]{The Carrion}"
-				},
-				"46-80": {
-					"description": "[[1d10 + 5]] @UUID[Compendium.wfrp4e-core.actors.T79RqnDOAQLn3I1s]{Zombies}"
-				},
-				"81-90": {
-					"description": "[[1d10]] @UUID[Compendium.wfrp4e-core.actors.6B7LMdYtunAftsFN]{Crypt Ghouls}"
-				},
-				"91-92": {
-					"description": "[[1d10]] @UUID[Compendium.wfrp4e-core.actors.hMbcLVjk7eUdxtqC]{Cairn Wraiths}"
-				},
-				"93-94": {
-					"description": "1 Spirit Host (@UUID[Compendium.wfrp4e-core.actors.GgSxlomoV220kd3G]{Ghost} with @UUID[Compendium.wfrp4e-core.items.E2Es82TvBKa7CoDG]{Swarm} Trait)"
-				},
-				"95-100": {
-					"description": "Roll Twice"
-				}
-			}
-		},
-		"Dirigible Locations - Front": {
-			"name": "Dirigible Locations - Front",
-			"results": {
-				"1-50": {
-					"description": "Hull"
-				},
-				"51-60": {
-					"description": "Deck"
-				},
-				"61-70": {
-					"description": "Engine"
-				},
-				"71-100": {
-					"description": "Balloon"
-				}
-			}
-		},
-		"Wild Magic": {
-			"name": "Wild Magic",
-			"results": {
-				"1-20": {
-					"description": "<p><strong>The Winds Recede</strong>: The Winds of Magic die down around you, ceasing to feed Daemonic creatures. All creatures within [[2d10]] yards that have both the @UUID[Compendium.wfrp4e-core.items.v3uzEthcq0JRar0J]{Daemonic} and @UUID[Compendium.wfrp4e-core.items.D0ImWEIMSDgElsnl]{Unstable} Traits must make a <strong>Challenging (+0) Leadership</strong> Test. Those that fail immediately dissolve back into the Realm of Chaos.</p>"
-				},
-				"21-35": {
-					"description": "<p><strong>Tzeentch’s Caprice</strong>: Randomly select one NPC or monster within [[1d10]] yards of the caster. This creature must take a <strong>Difficult (–10) Leadership</strong> Test. If they fail, the creature takes one Wound for each level of failure. On a Critical fumble, the creature takes [[1d10]] Wounds for each level of failure. Nothing can reduce these Wounds, including Armour, Talents, or spells.</p>"
-				},
-				"36-45": {
-					"description": "<p><strong>Chaotic Ebb</strong>: All creatures within [[2d10]] yards that have the @UUID[Compendium.wfrp4e-core.items.v3uzEthcq0JRar0J]{Daemonic} Trait have their Target number reduced by [[1d10]] for this round only.</p>"
-				},
-				"46-55": {
-					"description": "<p><strong>Storm of Pink Fire</strong>: Anyone attempting to cast a spell within [[2d10]] yards automatically produces a gout of pink flame instead of the intended spell effect. This is a <em>magic missile</em> causing +6 Damage which ignores Armour.</p>"
-				},
-				"56-65": {
-					"description": "<p><strong>Precarious Balance</strong>: The Winds of Magic are temporarily in equilibrium with the power of Chaos. Roll on the Miscast Tables as normal.</p>"
-				},
-				"66-75": {
-					"description": "<p><strong>The Eye of the Storm</strong>: The Winds of Magic are untroubled, and nothing happens — this time.</p>"
-				},
-				"76-85": {
-					"description": "<p><strong>Swell of Magic</strong>: The Winds of Magic experience a sudden, unexpected surge. Roll on the Miscast Tables twice.</p>"
-				},
-				"86-90": {
-					"description": "<p><strong>A Pink Fit</strong>: All creatures within [[1d10]] yards that have the @UUID[Compendium.wfrp4e-core.items.v3uzEthcq0JRar0J]{Daemonic} Trait can neither move nor take an Action this round. Instead, their flesh boils and quivers, and a @UUID[Actor.iDy8SDTwJSlCzZMl]{Pink Horror} pops out of their skin at the end of the round, landing beside them. The creatures themselves are unharmed.</p>"
-				},
-				"91-94": {
-					"description": "<p><strong>Chaotic Surge</strong>: All creatures within [[1d10]] yards that have the @UUID[Compendium.wfrp4e-core.items.v3uzEthcq0JRar0J]{Daemonic} Trait gain a + 1 bonus to their Target number for this round only.</p>"
-				},
-				"95-99": {
-					"description": "<p><strong>Daemonic Possession</strong>: Randomly select one enemy spellcaster within [[2d10]] yards. The selected NPC or monster must make a <strong>Difficult (–10) Willpower</strong> Test or spend the round writhing in agony as their body twists and contorts. At the end of the round, the spellcaster peels their own flesh off, and a Daemon comes forth from the ruins of the corpse. If there is no eligible spellcaster within range, treat this as a result of 66–75: The Eye of the Storm.</p>"
-				},
-				"100-100": {
-					"description": "<p><strong>Summoned from Beyond</strong>: More Daemons wink into existence beside the caster. [[1d10]] appropriate Daemonic entities appear.</p>"
-				}
-			}
-		},
-		"Dirigible Locations - Side": {
-			"name": "Dirigible Locations - Side",
-			"results": {
-				"1-50": {
-					"description": "Balloon"
-				},
-				"51-60": {
-					"description": "Dcek"
-				},
-				"61-70": {
-					"description": "Engine"
-				},
-				"71-100": {
-					"description": "Hull"
-				}
-			}
-		},
-		"Body Thief": {
-			"name": "Body Thief",
-			"results": {
-				"1-30": {
-					"name": "Blue Horror"
-				},
-				"31-60": {
-					"name": "Pink Horror"
-				},
-				"61-90": {
-					"name": "Flamer of Tzeentch"
-				},
-				"91-100": {
-					"description": "GM's Choice"
-				}
-			}
-		},
-		"Exploring Castle Reikguard": {
-			"name": "Exploring Castle Reikguard",
-			"results": {
-				"1-50": {
-					"description": "<b>Nothing</b>. The Characters search can continue unimpeded."
-				},
-				"51-61": {
-					"description": "<b>Just the Place!</b> The Characters feel that if they were eccentric tutors they would want access to a related place they have stumbled across, such as a bookshelf or study. One of them can make a <b>Challenging (+0) Intuition Test, and any SL resulting from that test added or subtracted from their current total.</b>"
-				},
-				"62-66": {
-					"description": "<b>A Clue!</b> Those scuff marks might be made by a shuffling old tutor. That torn bit of parchment looks like it came from an academic treatise. One Character can make an <b>Average (+20) Track</b> Test, and any SL resulting from that test can be added or subtracted from their current total."
-				},
-				"67-100": {
-					"description": "<b>Footsteps!</b> The Characters hear footsteps approaching. They have two Rounds to prepare. If they wish to hide, there are many convenient alcoves, arrow slits, suits of armour, and arrases throughout the castle. Whoever is making the noise will spot a Character on an opposed <b>Perception/Stealth (Urban)</b> Test. Roll d100 to determine who made the footsteps: @Table[footsteps]{Footsteps}"
-				}
-			}
-		},
-		"Fire Intensity": {
-			"name": "Fire Intensity",
-			"results": {
-				"1-1": {
-					"description": "<b>Dies Down</b>: Roll [[/r D10]] and subtract the result from the intensity of the blaze. This is the number of @Condition[Ablaze] Conditions to be applied from the next turn onwards."
-				},
-				"2-2": {
-					"description": "<b>Steady Burn</b>: The intensity of the blaze is maintained."
-				},
-				"3-3": {
-					"description": "<b>Intense Burn</b>: Roll [[/r D10]] and add the result to the intensity of the blaze. This is the number of @Condition[Ablaze] Conditions to be applied from the next turn onwards."
-				},
-				"4-4": {
-					"description": "<b>Fire Spreads</b>: The intensity of the blaze is maintained, but the fire also spreads to the deck, breaking out there with [[/r d10]] @Condition[Ablaze] Conditions."
-				}
-			}
-		}
-	}
+  "label": "Tablas (Imperio en Ruinas)",
+  "entries": {
+    "Complications During the Second Attack": {
+      "name": "Complicaciones durante el segundo ataque",
+      "results": {
+        "1-42": {
+          "description": "Un Hijo de Ulric carga en combate contra un Personaje elegido al azar en la zona. El Hijo de Ulric obtiene los beneficios de la carga y también puede beneficiarse de superar en número al Personaje si ya están trabados."
+        },
+        "88-92": {
+          "description": "@UUID[Actor.0Z49f8xUPns5OkTA]{El barón Heinrich} sufre un golpe crítico que le obliga a retirarse del combate y buscar atención médica."
+        },
+        "93-97": {
+          "description": "@UUID[Actor.RSmsdG8PqbyKnxlL]{El Sumo Capitular Volkmar} sufre un golpe crítico que le obliga a retirarse del combate y buscar atención médica."
+        },
+        "98-100": {
+          "description": "Weregardt Schlupmann carga en combate contra un Personaje elegido al azar en la zona. Weregardt obtiene los beneficios de la carga y también puede beneficiarse de superar en número al Personaje si ya están trabados. Si Weregardt está muerto, el atacante es un Hijo de Ulric normal."
+        },
+        "43-67": {
+          "description": "Matan a uno de los caballeros del Corazón Ardiente."
+        },
+        "68-82": {
+          "description": "Matan a uno de los caballeros del Lobo Blanco."
+        },
+        "83-87": {
+          "description": "@UUID[Actor.LzkGSosXU59kwBIV]{Veiran Thugenheim} sufre un golpe crítico que le obliga a retirarse del combate y buscar atención médica."
+        }
+      }
+    },
+    "Random Caster": {
+      "name": "Lanzador de hechizos aleatorios",
+      "results": {
+        "1-5": {
+          "description": "<p>@UUID[JournalEntry.YBVrpUHEjohB1H4f.JournalEntryPage.SCijiCw628GLE2pT#petty-spells]{Magia menor}</p>"
+        },
+        "6-10": {
+          "description": "<p>@UUID[JournalEntry.YBVrpUHEjohB1H4f.JournalEntryPage.SCijiCw628GLE2pT#arcane-spells]{Magia arcana}</p>"
+        },
+        "11-15": {
+          "description": "<p>@UUID[JournalEntry.YBVrpUHEjohB1H4f.JournalEntryPage.SCijiCw628GLE2pT#the-lore-of-beasts]{Saber de las Bestias}</p>"
+        },
+        "16-20": {
+          "description": "<p>@UUID[JournalEntry.YBVrpUHEjohB1H4f.JournalEntryPage.SCijiCw628GLE2pT#the-lore-of-death]{Saber de la Muerte}</p>"
+        },
+        "21-25": {
+          "description": "<p>@UUID[JournalEntry.YBVrpUHEjohB1H4f.JournalEntryPage.SCijiCw628GLE2pT#the-lore-of-fire]{Saber del Fuego}</p>"
+        },
+        "26-30": {
+          "description": "<p>@UUID[JournalEntry.YBVrpUHEjohB1H4f.JournalEntryPage.SCijiCw628GLE2pT#the-lore-of-heavens]{Saber de los Cielos}</p>"
+        },
+        "31-35": {
+          "description": "<p>@UUID[JournalEntry.YBVrpUHEjohB1H4f.JournalEntryPage.SCijiCw628GLE2pT#the-lore-of-metal]{Saber del Metal}</p>"
+        },
+        "36-40": {
+          "description": "<p>@UUID[JournalEntry.YBVrpUHEjohB1H4f.JournalEntryPage.SCijiCw628GLE2pT#the-lore-of-life]{Saber de la Vida}</p>"
+        },
+        "41-45": {
+          "description": "<p>@UUID[JournalEntry.YBVrpUHEjohB1H4f.JournalEntryPage.SCijiCw628GLE2pT#the-lore-of-light]{Saber de la Luz}</p>"
+        },
+        "46-50": {
+          "description": "<p>@UUID[JournalEntry.YBVrpUHEjohB1H4f.JournalEntryPage.SCijiCw628GLE2pT#the-lore-of-shadow]{Saber de las Sombras}</p>"
+        },
+        "51-55": {
+          "description": "<p>@UUID[JournalEntry.YBVrpUHEjohB1H4f.JournalEntryPage.SCijiCw628GLE2pT#the-lore-of-hedgecraft]{Saber de la Adivinación}</p>"
+        },
+        "56-60": {
+          "description": "<p>@UUID[JournalEntry.YBVrpUHEjohB1H4f.JournalEntryPage.SCijiCw628GLE2pT#the-lore-of-witchcraft]{Saber de la Brujería}</p>"
+        },
+        "61-65": {
+          "description": "<p>@UUID[JournalEntry.YBVrpUHEjohB1H4f.JournalEntryPage.SCijiCw628GLE2pT#the-lore-of-daemonology]{Saber de la Demonología}</p>"
+        },
+        "66-70": {
+          "description": "<p>@UUID[JournalEntry.YBVrpUHEjohB1H4f.JournalEntryPage.SCijiCw628GLE2pT#the-lore-of-necromancy]{Saber de la Nigromancia}</p>"
+        },
+        "71-79": {
+          "description": "<p>@UUID[JournalEntry.gX4TCKy0TPwS68ba.JournalEntryPage.MOIADJ2A0ZOzDGEp]{Saber de Slaanesh}</p>"
+        },
+        "80-95": {
+          "description": "<p>@UUID[JournalEntry.IZVgB7zmTm4rK2yJ.JournalEntryPage.6aHizetwTRbkMZ7W#the-lore-of-tzeentch]{Saber de Tzeentch}</p>"
+        },
+        "96-100": {
+          "description": "A elección del DJ"
+        }
+      }
+    },
+    "Dirigible Locations - Rear": {
+      "name": "Ubicaciones del dirigible - Trasera",
+      "results": {
+        "1-50": {
+          "description": "Motor"
+        },
+        "51-60": {
+          "description": "Cubierta"
+        },
+        "61-70": {
+          "description": "Casco"
+        },
+        "71-100": {
+          "description": "Globo"
+        }
+      }
+    },
+    "Complications During the Third Attack": {
+      "name": "Complicaciones durante el tercer ataque",
+      "results": {
+        "1-42": {
+          "description": "Un Hijo de Ulric carga en combate contra un Personaje elegido al azar en la zona. El Hijo de Ulric obtiene los beneficios de la carga y también puede beneficiarse de superar en número al Personaje si ya están trabados."
+        },
+        "43-67": {
+          "description": "Matan a un caballero del Corazón Ardiente."
+        },
+        "68-82": {
+          "description": "Matan a un caballero del Lobo Blanco."
+        },
+        "83-89": {
+          "description": "El Ar-Ulric es derribado, le arrancan su piel de lobo blanco y la arrojan al barro fuera del templo."
+        },
+        "88-95": {
+          "description": "El Gran Teogonista Yorri XV sufre un golpe crítico generado aleatoriamente."
+        },
+        "96-100": {
+          "description": "Beate Moser carga en combate contra un Personaje elegido al azar en la zona. Beate obtiene los beneficios de la carga y también puede beneficiarse de superar en número al Personaje si ya están trabados. Si Beate ha muerto, el atacante es un Hijo de Ulric normal."
+        }
+      }
+    },
+    "Eating Purple Caps": {
+      "name": "Cómo ingerir hongos de sombrero púrpura",
+      "description": "Estas setas están contaminadas por la magia que emana de la cueva y comerlas concede poderosas visiones del pasado y del futuro. Al cabo de 1d10 turnos de consumir un hongo de sombrero púrpura, el Personaje debe realizar un Chequeo como si hubiera consumido un pedazo de raíz extraña. Si sucumbe, su vista se oscurece y ve patrones de colores arremolinándose en el aire a su alrededor, que recuerdan a las pinturas de Ezcupecarcajadaz. Formas imprecisas, casi como formas de vida, nadan por el aire. Poco a poco, el Personaje empieza a experimentar vívidas visiones.",
+      "results": {
+        "1-10": {
+          "description": "<p><strong>Los Primeros.</strong> El mundo es hielo. Brillantes figuras de luz descienden al desfiladero y todo comienza a derretirse.</p>"
+        },
+        "11-20": {
+          "description": "<p><strong>Nómadas cansados.</strong> Una interminable hilera de tropas enanas atraviesa el desfiladero en dirección al Personaje, ataviadas con armaduras doradas. Están cansados y, a medida que marchan, se hunden lentamente en el suelo. Hay un abrumador aire de melancolía.</p>"
+        },
+        "21-30": {
+          "description": "<p><strong>Comienza la batalla final.</strong> Sigmar camina cansado por el desfiladero inferior acompañado por un lobo y un jabalí. Una figura alada se cierne sobre él y levanta su martillo. El Personaje se siente acalorado y agitado.</p>"
+        },
+        "31-40": {
+          "description": "<p><strong>Las sombras vuelven.</strong> El Personaje está de vuelta en @UUID[Compendium.wfrp4e-eis.journals.ro7SIltM899Ogrk8]{Bögenhafen}, formando parte del ritual de @UUID[Compendium.wfrp4e-eis.actors.LG5qATEIFPE9bezB]{Teugen}. Sabe lo que está a punto de ocurrir, pero no puede impedirlo. Todo sucede como antes, pero el ritual es impedido por el Personaje entonando una plegaria a Sigmar. Teugen muere en una luz sagrada. (<em>Nota: si el Personaje no participó en Enemigo en las Sombras, vuelve a tirar esta visión</em>).</p>"
+        },
+        "41-50": {
+          "description": "<p><strong>El Gran Verde</strong>. El Personaje se encuentra transportado a una interminable llanura rocosa, llena de orcos y goblins luchando. Por encima de estos pieles verdes, dos enormes orcos se ciernen en el cielo, teniendo su propia pelea a puñetazos. Una de las figuras (Mork… o tal vez Gork) se fija en el Personaje, se inclina y lo aparta con un enorme dedazo. «LARGO DE AQUÍ, HUMANITO. ESTO NO TIENE QUE VER CONTIGO», brama.</p>"
+        },
+        "51-60": {
+          "description": "<p><strong>Alzando el vuelo</strong>. Hordas de goblins del clan Panzaloca suben por el desfiladero como una marea verde que rodea al Personaje. A su paso, a cada uno le crecen un par de grasientas alas negras y vuela hacia el sur.</p>"
+        },
+        "61-70": {
+          "description": "<p><strong>El regreso</strong>. El Personaje mira por el desfiladero hacia la cascada y se ve a sí mismo y al resto de su grupo volviendo de la cueva. Parecen atormentados y ligeramente histéricos.</p>"
+        },
+        "71-80": {
+          "description": "<p><strong>Vigilantes</strong>. Nueve ojos inhumanos aparecen ardiendo en el cielo, cada uno distinto de los demás. Giran en círculo y el Personaje se marea y queda extasiado.</p>"
+        },
+        "81-90": {
+          "description": "<p><strong>El mundo plegado</strong>. El Personaje permanece inmóvil mientras sus compañeros se pliegan sobre sí mismos como si fueran de papel. El desfiladero se pliega, el cielo se pliega y se queda solo en el vacío. Una voz le habla desde la nada: «Está en equilibrio».</p>"
+        },
+        "91-100": {
+          "description": "<p><strong>Altdorf en llamas</strong>. El Personaje siente cómo se eleva en el aire y planea sobre Altdorf. Tentáculos morados y rosas que se originan en la @UUID[Compendium.wfrp4e-altdorf.journals.cDOlXEpTvnuaOJ0P.JournalEntryPage.TwV8JKaTUnfo3ipT]{Catedral de Sigmar} se extienden por la ciudad.</p>"
+        }
+      }
+    },
+    "Footsteps": {
+      "name": "Pasos",
+      "results": {
+        "1-45": {
+          "description": "Sirviente menor"
+        },
+        "46-60": {
+          "description": "Sirviente mayor"
+        },
+        "61-80": {
+          "description": "Caballero de patrulla"
+        },
+        "81-96": {
+          "description": "Pareja de caballeros de patrulla"
+        },
+        "97-99": {
+          "description": "Uno de los Nueve Ojos residentes"
+        },
+        "100-100": {
+          "name": "Príncipe Heredero Wolfgang"
+        }
+      }
+    },
+    "Spell Syphon": {
+      "name": "Imbibición de hechizos",
+      "results": {
+        "1-2": {
+          "description": "<b>Sin efecto</b>: las energías mágicas hierven en una llamarada de energía inofensiva pero espectacular."
+        },
+        "3-7": {
+          "description": "<b>Imbibidor de hechizos</b>: los escribas azules lanzan el hechizo en lugar del lanzador. Esto se añade a cualquier hechizo que puedan lanzar este asalto."
+        },
+        "8-9": {
+          "description": "<b>Hechizo reflejado</b>: tanto el lanzador como los escribas azules lanzan el hechizo. Los escribas azules pueden lanzar un hechizo adicional en este asalto."
+        },
+        "10-10": {
+          "description": "<b>Derrame de poder</b>: las energías del hechizo son fatalmente interrumpidas. Tanto el lanzador como los escribas azules se encuentran en el centro de una explosión de Explosión 5, Daño +6."
+        }
+      }
+    },
+    "Escaping Streissen": {
+      "name": "Escapar de Streissen",
+      "results": {
+        "1-25": {
+          "description": "Una mujer abre la puerta de su casa y ve a los Personajes. <i>«Ere Larrs, estos son los delincuentes que buscan»</i>. No está dispuesta a ayudar a las tropas de Leitdorf y cierra la puerta si no la insultan de alguna manera."
+        },
+        "26-50": {
+          "description": "Los Personajes ven a un joven sacerdote de Morr usando ceniza en su pulgar para dibujar un cuervo en la frente de un cadáver. Les hace un gesto con la cabeza y no grita ninguna advertencia."
+        },
+        "51-75": {
+          "description": "Los pregoneros empiezan a declarar que si los Personajes no se rinden antes de la campanada de la hora siguiente, se ejecutará a un habitante de la ciudad por cada uno de ellos."
+        },
+        "76-100": {
+          "description": "Se sube leña a las almenas y se encienden pequeñas hogueras para iluminar las murallas y dificultar la huida de los Personajes por allí."
+        }
+      }
+    },
+    "Wind Table (Empire in Ruins)": {
+      "name": "Tabla de viento (Imperio en Ruinas)",
+      "results": {
+        "1-3": {
+          "description": "<b>Viento de cola tranquilo</b>"
+        },
+        "4-7": {
+          "description": "<b>Viento de costado tranquilo</b>"
+        },
+        "8-10": {
+          "description": "<b>Viento en contra tranquilo</b>"
+        },
+        "11-13": {
+          "description": "<b>Viento de cola ligero</b>: Velocidad de movimiento: +5%"
+        },
+        "14-17": {
+          "description": "<b>Viento de costado ligero</b>: Sin modificadores"
+        },
+        "18-20": {
+          "description": "<b>Viento en contra ligero</b>: Velocidad de movimiento: -5%"
+        },
+        "21-23": {
+          "description": "<b>Viento de cola moderado</b>: Velocidad de movimiento: +10%"
+        },
+        "24-27": {
+          "description": "<b>Viento de costado moderado</b>: Velocidad de movimiento: +5%<br />El aumento de movimiento mostrado solo puede conseguirse virando, lo que requiere tener éxito en un Chequeo de <b>Navegar</b>."
+        },
+        "28-30": {
+          "description": "<b>Viento en contra moderado</b>: Velocidad de movimiento: -10%"
+        },
+        "31-33": {
+          "description": "<b>Viento de cola fuerte</b>: Velocidad de movimiento: +20%"
+        },
+        "34-37": {
+          "description": "<b>Viento de costado fuerte</b>: Velocidad de movimiento: +10%<br />El aumento de movimiento mostrado solo puede conseguirse virando, lo que requiere tener éxito en un Chequeo de <b>Navegar</b>."
+        },
+        "38-40": {
+          "description": "<b>Viento en contra fuerte</b>: Velocidad de movimiento: -20%"
+        },
+        "41-43": {
+          "description": "<b>Viento de cola muy fuerte</b>: Velocidad de movimiento: +25%"
+        },
+        "44-47": {
+          "description": "<b>Viento de costado muy fuerte</b>: Se debe tener éxito en un Chequeo de Navegar para aterrizar el dirigible y desmontar sus componentes más frágiles antes de que resulte dañado por los fuertes vientos. Si no puede aterrizar, se debe tener éxito en un <b>Chequeo Complicado (–10) de Navegar</b> para dirigirlo de forma que no sufra daños. Si se fracasa, tira en la tabla de @Table[dirigible-locations-side]{Ubicaciones de impacto del dirigible} y aplica un Golpe Crítico a la ubicación en cuestión. El dirigible también pierde [[/r 2d10 # Pies de altitud perdidos]] pies de altitud. Este problema puede mitigarse girando el dirigible de forma que el viento quede detrás, pero esto significará que acelera en esa dirección hasta que los vientos amainen."
+        },
+        "48-50": {
+          "description": "<b>Viento en contra muy fuerte</b>: Se debe tener éxito en un Chequeo de Navegar para aterrizar el dirigible y desmontar sus componentes más frágiles antes de que resulte dañado por los fuertes vientos. Si no puede aterrizar, se debe tener éxito en un <b>Chequeo Complicado (–10) de Navegar</b> para dirigirlo de forma que no sufra daños. Si se fracasa, tira en la tabla de @Table[dirigible-locations-front]{Ubicaciones de impacto del dirigible} y aplica un Golpe Crítico a la ubicación en cuestión. El dirigible también pierde [[/r 2d10 # Pies de altitud perdidos]] pies de altitud. Este problema puede mitigarse girando el dirigible de forma que el viento quede detrás, pero esto significará que acelera en esa dirección hasta que los vientos amainen."
+        }
+      }
+    },
+    "Random Undead": {
+      "name": "Muertos vivientes al azar",
+      "results": {
+        "1-30": {
+          "description": "[[1d10]] @UUID[Compendium.wfrp4e-core.actors.Mt5JAoOSaEH1PdcP]{esqueletos}"
+        },
+        "31-35": {
+          "description": "[[2d10]] @UUID[Compendium.wfrp4e-core.actors.Mt5JAoOSaEH1PdcP]{esqueletos}"
+        },
+        "36-40": {
+          "description": "[[1d10]] @UUID[Compendium.wfrp4e-horned-rat.actors.FRS2PzhU3H98XfTX]{calaveras voladoras de la muerte}"
+        },
+        "41-45": {
+          "description": "3 @UUID[Compendium.wfrp4e-horned-rat.actors.KE2xU8UltLaCnulO]{carroñeros}"
+        },
+        "46-80": {
+          "description": "[[1d10 + 5]] @UUID[Compendium.wfrp4e-core.actors.T79RqnDOAQLn3I1s]{zombis}"
+        },
+        "81-90": {
+          "description": "[[1d10]] @UUID[Compendium.wfrp4e-core.actors.6B7LMdYtunAftsFN]{necrófagos de la cripta}"
+        },
+        "91-92": {
+          "description": "[[1d10]] @UUID[Compendium.wfrp4e-core.actors.hMbcLVjk7eUdxtqC]{espectros}"
+        },
+        "93-94": {
+          "description": "1 hueste espectral (@UUID[Compendium.wfrp4e-core.actors.GgSxlomoV220kd3G]{fantasma} con el Rasgo @UUID[Compendium.wfrp4e-core.items.E2Es82TvBKa7CoDG]{Enjambre})"
+        },
+        "95-100": {
+          "description": "Tira dos veces."
+        }
+      }
+    },
+    "Dirigible Locations - Front": {
+      "name": "Ubicaciones del dirigible - Frontal",
+      "results": {
+        "1-50": {
+          "description": "Casco"
+        },
+        "51-60": {
+          "description": "Cubierta"
+        },
+        "61-70": {
+          "description": "Motor"
+        },
+        "71-100": {
+          "description": "Globo"
+        }
+      }
+    },
+    "Wild Magic": {
+      "name": "Magia salvaje",
+      "results": {
+        "1-20": {
+          "description": "<p><strong>Los vientos retroceden</strong>: los Vientos de la Magia se extinguen a tu alrededor, dejando de alimentar a las criaturas demoníacas. Todas las criaturas en un radio de [[2d10]] yardas que tengan los Rasgos @UUID[Compendium.wfrp4e-core.items.v3uzEthcq0JRar0J]{Demoníaco} e @UUID[Compendium.wfrp4e-core.items.D0ImWEIMSDgElsnl]{Inestable} deben hacer un <strong>Chequeo Desafiante (+0) de Mando</strong>. Las que fracasan se disuelven inmediatamente en el Reino del Caos.</p>"
+        },
+        "21-35": {
+          "description": "<p><strong>Capricho de Tzeentch</strong>: elige al azar un PNJ o monstruo en un radio de [[1d10]] yardas del lanzador. Esta criatura debe realizar un <strong>Chequeo Complicado (–10) de Mando</strong>. Si fracasa, la criatura sufre una Herida por cada nivel de fracaso. En un fracaso crítico, la criatura sufre [[1d10]] Heridas por cada nivel de fracaso. Nada puede reducir estas Heridas, incluyendo Armaduras, Talentos o hechizos.</p>"
+        },
+        "36-45": {
+          "description": "<p><strong>Reflujo caótico</strong>: todas las criaturas en un radio de [[2d10]] yardas que tengan el Rasgo @UUID[Compendium.wfrp4e-core.items.v3uzEthcq0JRar0J]{Demoníaco} ven reducido su número objetivo en [[1d10]] solo durante este asalto.</p>"
+        },
+        "46-55": {
+          "description": "<p><strong>Tormenta de fuego rosa</strong>: cualquiera que intente lanzar un hechizo en un radio de [[2d10]] yardas produce automáticamente un chorro de llamas rosas en lugar del efecto del hechizo previsto. Se trata de un <em>proyectil mágico</em> que causa +6 de Daño e ignora la Armadura.</p>"
+        },
+        "56-65": {
+          "description": "<p><strong>Equilibrio precario</strong>: los Vientos de la Magia están temporalmente en equilibrio con el poder del Caos. Tira en las Tablas de Disfunción como de costumbre.</p>"
+        },
+        "66-75": {
+          "description": "<p><strong>El Ojo de la Tormenta</strong>: los Vientos de la Magia no se alteran y no ocurre nada… esta vez.</p>"
+        },
+        "76-85": {
+          "description": "<p><strong>Oleada de magia</strong>: los Vientos de la Magia experimentan una oleada repentina e inesperada. Tira dos veces en las Tablas de Disfunción.</p>"
+        },
+        "86-90": {
+          "description": "<p><strong>Un ataque rosa</strong>: todas las criaturas en un radio de [[1d10]] yardas que tengan el Rasgo @UUID[Compendium.wfrp4e-core.items.v3uzEthcq0JRar0J]{Demoníaco} no pueden moverse ni realizar ninguna Acción este asalto. En su lugar, su carne hierve, tiembla y un @UUID[Actor.iDy8SDTwJSlCzZMl]{horror rosa} sale de su piel al final del asalto, aterrizando a su lado. Las criaturas resultan ilesas.</p>"
+        },
+        "91-94": {
+          "description": "<p><strong>Oleada caótica</strong>: todas las criaturas en un radio de [[1d10]] yardas que tengan el Rasgo @UUID[Compendium.wfrp4e-core.items.v3uzEthcq0JRar0J]{Demoníaco} obtienen un bonificador de +1 a su número objetivo solo durante este asalto.</p>"
+        },
+        "95-99": {
+          "description": "<p><strong>Posesión demoníaca</strong>: selecciona al azar un hechicero enemigo en un radio de [[2d10]] yardas. El PNJ o monstruo seleccionado debe hacer un <strong>Chequeo Complicado (–10) de Voluntad</strong> o pasar el asalto retorciéndose de agonía mientras su cuerpo se retuerce y contorsiona. Al final del asalto, el hechicero se desprende de su propia carne y un demonio surge de los restos del cadáver. Si no hay ningún hechicero elegible dentro del alcance, trata esto como un resultado de 66–75: El Ojo de la Tormenta.</p>"
+        },
+        "100-100": {
+          "description": "<p><strong>Invocado desde el Más Allá</strong>: más demonios surgen junto al lanzador. Aparecen [[1d10]] entidades demoníacas apropiadas.</p>"
+        }
+      }
+    },
+    "Dirigible Locations - Side": {
+      "name": "Ubicaciones del dirigible - Lateral",
+      "results": {
+        "1-50": {
+          "description": "Globo"
+        },
+        "51-60": {
+          "description": "Cubierta"
+        },
+        "61-70": {
+          "description": "Motor"
+        },
+        "71-100": {
+          "description": "Casco"
+        }
+      }
+    },
+    "Body Thief": {
+      "name": "El ladrón de cuerpos",
+      "results": {
+        "1-30": {
+          "name": "Horror azul"
+        },
+        "31-60": {
+          "name": "Horror rosa"
+        },
+        "61-90": {
+          "name": "Incinerador de Tzeentch"
+        },
+        "91-100": {
+          "description": "A elección del DJ"
+        }
+      }
+    },
+    "Exploring Castle Reikguard": {
+      "name": "Explorando el castillo Reikguard",
+      "results": {
+        "1-50": {
+          "description": "<b>Nada</b>. La búsqueda de los Personajes puede continuar sin impedimentos."
+        },
+        "51-61": {
+          "description": "<b>¡Justo el lugar!</b> Los Personajes creen que si fueran tutores excéntricos querrían tener acceso a un lugar relacionado con el que han tropezado, como una estantería o un estudio. Uno de ellos puede hacer un <b>Chequeo Desafiante (+0) de Intuición, y cualquier NE resultante de ese Chequeo se suma o se resta de su total actual.</b>"
+        },
+        "62-66": {
+          "description": "<b>¡Una pista!</b> Esas marcas podrían ser de un viejo tutor arrastrando los pies. Ese trozo de pergamino rasgado parece sacado de un tratado académico. Un Personaje puede hacer un <b>Chequeo Normal (+20) de Rastrear</b>, y cualquier NE resultante de ese Chequeo puede sumarse o restarse de su total actual."
+        },
+        "67-100": {
+          "description": "<b>¡Pasos!</b> Los Personajes oyen pasos acercándose. Tienen dos Asaltos para prepararse. Si desean esconderse, hay muchas alcobas, saeteras, armaduras y tapices por todo el castillo. Quienquiera que esté haciendo el ruido descubrirá a un Personaje en un <b>Chequeo Enfrentado de Percepción/Sigilo (urbano)</b>. Tira 1d100 para determinar quién ha dado los pasos: @Table[footsteps]{Pasos}"
+        }
+      }
+    },
+    "Fire Intensity": {
+      "name": "Intensidad del fuego",
+      "results": {
+        "1-1": {
+          "description": "<b>Se apaga</b>: tira [[/r D10]] y resta el resultado de la intensidad del incendio. Este es el número de Estados de @Condition[Ardiendo] que se aplicarán a partir del siguiente turno."
+        },
+        "2-2": {
+          "description": "<b>Llama continua</b>: la intensidad del incendio se mantiene."
+        },
+        "3-3": {
+          "description": "<b>Llama intensa</b>: tira [[/r D10]] y suma el resultado a la intensidad del incendio. Este es el número de Estados de @Condition[Ardiendo] que se aplicarán a partir del siguiente turno."
+        },
+        "4-4": {
+          "description": "<b>El fuego se propaga</b>: la intensidad del incendio se mantiene, pero el fuego también se propaga a la cubierta, desatándose allí con [[/r d10]] Estados de @Condition[Ardiendo]."
+        }
+      }
+    }
+  }
 }

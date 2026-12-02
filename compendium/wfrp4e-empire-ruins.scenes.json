@@ -1,163 +1,121 @@
 {
-	"label": "Scenes (Empire in Ruins)",
-	"entries": {
-		"Shining Rock": {
-			"name": "Shining Rock",
-			"drawings": {
-				"Altdorf-Middenheim Road": "Altdorf-Middenheim Road",
-				"Shrine Marker": "Shrine Marker",
-				"Shrine": "Shrine",
-				"Priest Quarters": "Priest Quarters",
-				"The Hall": "The Hall",
-				"Kitchen and Stores": "Kitchen and Stores",
-				"Ulrican Dormitory": "Ulrican Dormitory",
-				"Sigmarite Dormitory": "Sigmarite Dormitory"
-			},
-			"image": "modules/wfrp4e-empire-ruins/assets/maps/shining-rock.webp",
-			"levels": [
-				{
-					"background": "modules/wfrp4e-empire-ruins/assets/maps/shining-rock.webp"
-				}
-			]
-		},
-		"Volkshalle": {
-			"name": "Volkshalle",
-			"drawings": {
-				"COURTYARD": "COURTYARD",
-				"VOLKSHALLE": "VOLKSHALLE",
-				"THE CELLAR": "THE CELLAR",
-				"Main Hall": "Main Hall",
-				"Viewing Hall": "Viewing Hall",
-				"Emperor's Throne": "Emperor's Throne",
-				"Reliquary": "Reliquary",
-				"Main Entrance": "Main Entrance",
-				"Guard Posts": "Guard Posts",
-				"Shrine to Sigmar": "Shrine to Sigmar",
-				"Stairs to Cellar": "Stairs to Cellar",
-				"Under Reliquary": "Under Reliquary",
-				"Wine Racks": "Wine Racks",
-				"Beer Kegs": "Beer Kegs",
-				"Anteroom": "Anteroom",
-				"Stairs Up": "Stairs Up"
-			},
-			"image": "modules/wfrp4e-empire-ruins/assets/maps/volkshalle.webp",
-			"levels": [
-				{
-					"background": "modules/wfrp4e-empire-ruins/assets/maps/volkshalle.webp"
-				}
-			]
-		},
-		"The Lost Gorge": {
-			"name": "The Lost Gorge",
-			"drawings": {
-				"Ancient Rockfall": "Ancient Rockfall",
-				"Black Fire Pass": "Black Fire Pass",
-				"Traps": "Traps",
-				"Boulder Cluster": "Boulder Cluster",
-				"Pinch Point": "Pinch Point",
-				"Entrance Hole": "Entrance Hole",
-				"Snotrom and Mushlings": "Snotrom and Mushlings",
-				"Fallen Rock - End of Madcraw Territory": "Fallen Rock - End of Madcraw Territory",
-				"Abandoned Camp": "Abandoned Camp",
-				"Purple Cap Colonies": "Purple Cap Colonies",
-				"Bridge over Ravine": "Bridge over Ravine",
-				"Cacklespit's Cave": "Cacklespit's Cave",
-				"Skargobbo Cave": "Skargobbo Cave",
-				"Main Cavern": "Main Cavern",
-				"Runt Caves": "Runt Caves",
-				"The Drop": "The Drop",
-				"To Birthshroom Caves and Beyond": "To Birthshroom Caves and Beyond"
-			},
-			"image": "modules/wfrp4e-empire-ruins/assets/maps/the-lost-gorge.webp",
-			"levels": [
-				{
-					"background": "modules/wfrp4e-empire-ruins/assets/maps/the-lost-gorge.webp"
-				}
-			]
-		},
-		"Black Fire Pass": {
-			"name": "Black Fire Pass",
-			"drawings": {
-				"Grenztadt": "Grenztadt",
-				"Old Dwarf Road": "Old Dwarf Road",
-				"Bloodmoss Plain": "Bloodmoss Plain",
-				"Battleground": "Battleground",
-				"Dog Peak Pass": "Dog Peak Pass",
-				"Lost Gorge": "Lost Gorge",
-				"Shrine": "Shrine",
-				"Black Fire Keep": "Black Fire Keep",
-				"Dok A Dum": "Dok A Dum",
-				"Temple of Sigmar": "Temple of Sigmar",
-				"Vithang Dum": "Vithang Dum",
-				"Shrine of the Divine Comet": "Shrine of the Divine Comet",
-				"Three Mothers": "Three Mothers",
-				"Zan Mingol": "Zan Mingol",
-				"Mine": "Mine"
-			},
-			"image": "modules/wfrp4e-empire-ruins/assets/maps/black-fire-pass.webp",
-			"levels": [
-				{
-					"background": "modules/wfrp4e-empire-ruins/assets/maps/black-fire-pass.webp"
-				}
-			]
-		},
-		"Wolfshügal Shrine": {
-			"name": "Wolfshügal Shrine",
-			"drawings": {
-				"1": "1",
-				"2": "2",
-				"3": "3",
-				"4": "4",
-				"5": "5",
-				"WOLFSHÙGAL SHRINE": "WOLFSHÙGAL SHRINE",
-				"1. Sacred Crag": "1. Sacred Crag",
-				"2. Overhanging Tree": "2. Overhanging Tree",
-				"3. The Blocked Tunnel": "3. The Blocked Tunnel",
-				"4. Destroyed Huts": "4. Destroyed Huts",
-				"5. Brother Adric's Hut": "5. Brother Adric's Hut"
-			},
-			"image": "modules/wfrp4e-empire-ruins/assets/maps/wolfshugal-shrine.webp",
-			"levels": [
-				{
-					"background": "modules/wfrp4e-empire-ruins/assets/maps/wolfshugal-shrine.webp"
-				}
-			]
-		},
-		"Diesdorf": {
-			"name": "Diesdorf",
-			"drawings": {
-				"The Down": "The Down",
-				"Artillery Field": "Artillery Field",
-				"The Military College": "The Military College",
-				"Gunpowder Magazine": "Gunpowder Magazine",
-				"Dwarf Hall": "Dwarf Hall",
-				"Fortified Gate": "Fortified Gate",
-				"South Gate": "South Gate",
-				"The Triangle": "The Triangle",
-				"Magnus Platz": "Magnus Platz",
-				"West Watch": "West Watch",
-				"Sinkel Theatre": "Sinkel Theatre",
-				"Shallyan Temlpe": "Shallyan Temlpe",
-				"Temple to Sigmar": "Temple to Sigmar",
-				"Docks": "Docks",
-				"Dock Gate": "Dock Gate",
-				"North Gate": "North Gate"
-			},
-			"image": "modules/wfrp4e-empire-ruins/assets/maps/diesdorf.webp",
-			"levels": [
-				{
-					"background": "modules/wfrp4e-empire-ruins/assets/maps/diesdorf.webp"
-				}
-			]
-		},
-		"Caves of Chaos": {
-			"name": "Caves of Chaos",
-			"image": "modules/wfrp4e-empire-ruins/assets/maps/caves-of-chaos.webp",
-			"levels": [
-				{
-					"background": "modules/wfrp4e-empire-ruins/assets/maps/caves-of-chaos.webp"
-				}
-			]
-		}
-	}
+  "label": "Escenas (Imperio en Ruinas)",
+  "entries": {
+    "Shining Rock": {
+      "name": "Roca Brillante",
+      "drawings": {
+        "Altdorf-Middenheim Road": "Carretera Altdorf-Middenheim",
+        "Shrine Marker": "Indicador del santuario",
+        "Shrine": "Santuario",
+        "Priest Quarters": "Alojamiento de los sacerdotes",
+        "The Hall": "Salón",
+        "Kitchen and Stores": "Cocina y almacenes",
+        "Ulrican Dormitory": "Dormitorio ulricano",
+        "Sigmarite Dormitory": "Dormitorio sigmarita"
+      }
+    },
+    "Volkshalle": {
+      "name": "Volkshalle",
+      "drawings": {
+        "COURTYARD": "PATIO",
+        "VOLKSHALLE": "VOLKSHALLE",
+        "THE CELLAR": "LA BODEGA",
+        "Main Hall": "Sala principal",
+        "Viewing Hall": "Zona de observación",
+        "Emperor's Throne": "Trono del Emperador",
+        "Reliquary": "Relicario",
+        "Main Entrance": "Entrada principal",
+        "Guard Posts": "Puestos de guardia",
+        "Shrine to Sigmar": "Santuario de Sigmar",
+        "Stairs to Cellar": "Escaleras a la bodega",
+        "Under Reliquary": "Bajo el relicario",
+        "Wine Racks": "Estanterías de vino",
+        "Beer Kegs": "Barriles de cerveza",
+        "Anteroom": "Antesala",
+        "Stairs Up": "Escaleras de subida"
+      }
+    },
+    "The Lost Gorge": {
+      "name": "El Desfiladero Perdido",
+      "drawings": {
+        "Ancient Rockfall": "Antiguo desprendimiento de rocas",
+        "Black Fire Pass": "Paso del Fuego Negro",
+        "Traps": "Trampas",
+        "Boulder Cluster": "Grupo de pedruscos",
+        "Pinch Point": "El punto de pinzamiento",
+        "Entrance Hole": "El agujero de entrada",
+        "Snotrom and Mushlings": "Snotrroms y champiñónidos",
+        "Fallen Rock - End of Madcraw Territory": "Roca caída - Fin del territorio Panzaloca",
+        "Abandoned Camp": "Campamento abandonado",
+        "Purple Cap Colonies": "Colonias de sombreros púrpura",
+        "Bridge over Ravine": "Puente sobre el barranco",
+        "Cacklespit's Cave": "Cueva de Ezcupecarcajadaz",
+        "Skargobbo Cave": "Cueva de los skargobbos",
+        "Main Cavern": "Caverna principal",
+        "Runt Caves": "Cuevas de los pequeñuelos",
+        "The Drop": "La poza",
+        "To Birthshroom Caves and Beyond": "A las cuevas de cría y más allá"
+      }
+    },
+    "Black Fire Pass": {
+      "name": "El paso del Fuego Negro",
+      "drawings": {
+        "Grenztadt": "Grenztadt",
+        "Old Dwarf Road": "Vieja Carretera Enana",
+        "Bloodmoss Plain": "Llanura Musgo de Sangre",
+        "Battleground": "Campo de batalla",
+        "Dog Peak Pass": "Paso del Pico del Perro",
+        "Lost Gorge": "Desfiladero Perdido",
+        "Shrine": "Santuario",
+        "Black Fire Keep": "Torreón Fuego Negro",
+        "Dok A Dum": "Dok A Dum",
+        "Temple of Sigmar": "Templo de Sigmar",
+        "Vithang Dum": "Vithang Dum",
+        "Shrine of the Divine Comet": "Santuario del Cometa Divino",
+        "Three Mothers": "Tres Madres",
+        "Zan Mingol": "Zan Mingol",
+        "Mine": "Mina"
+      }
+    },
+    "Wolfshügal Shrine": {
+      "name": "Santuario de Wolfshügel",
+      "drawings": {
+        "1": "1",
+        "2": "2",
+        "3": "3",
+        "4": "4",
+        "5": "5",
+        "WOLFSHÙGAL SHRINE": "SANTUARIO DE WOLFSHÜGEL",
+        "1. Sacred Crag": "1. Peñón Sagrado",
+        "2. Overhanging Tree": "2. Árbol colgante",
+        "3. The Blocked Tunnel": "3. Túnel bloqueado",
+        "4. Destroyed Huts": "4. Chozas destruidas",
+        "5. Brother Adric's Hut": "5. Cabaña del hermano Adric"
+      }
+    },
+    "Diesdorf": {
+      "name": "Diesdorf",
+      "drawings": {
+        "The Down": "Bajo Diesdorf",
+        "Artillery Field": "Campo de artillería",
+        "The Military College": "Colegio militar",
+        "Gunpowder Magazine": "Polvorín",
+        "Dwarf Hall": "Salón de los enanos",
+        "Fortified Gate": "Puerta fortificada",
+        "South Gate": "Puerta Sur",
+        "The Triangle": "El Triángulo",
+        "Magnus Platz": "Magnus Platz",
+        "West Watch": "Guardia oeste",
+        "Sinkel Theatre": "Teatro Sinkel",
+        "Shallyan Temlpe": "Templo de Shallya",
+        "Temple to Sigmar": "Templo de Sigmar",
+        "Docks": "Muelles",
+        "Dock Gate": "Puerta del Muelle",
+        "North Gate": "Puerta Norte"
+      }
+    },
+    "Caves of Chaos": {
+      "name": "Las cuevas del Caos"
+    }
+  }
 }
