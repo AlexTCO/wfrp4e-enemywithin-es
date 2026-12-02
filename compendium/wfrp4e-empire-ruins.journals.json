@@ -4,9 +4,8 @@
 		"Adventure": "Adventure",
 		"Companion": "Companion"
 	},
-	"entries": [
-		{
-			"id": "The Place of Shining Rock",
+	"entries": {
+		"The Place of Shining Rock": {
 			"name": "The Place of Shining Rock",
 			"pages": {
 				"The Place of Shining Rock": {
@@ -31,8 +30,7 @@
 				}
 			}
 		},
-		{
-			"id": "Altdorf in Chaos",
+		"Altdorf in Chaos": {
 			"name": "Altdorf in Chaos",
 			"pages": {
 				"Altdorf in Chaos": {
@@ -61,8 +59,7 @@
 				}
 			}
 		},
-		{
-			"id": "Chapter 5 - The March of Unity",
+		"Chapter 5 - The March of Unity": {
 			"name": "Chapter 5 - The March of Unity",
 			"pages": {
 				"A Spy on the Road": {
@@ -87,8 +84,7 @@
 				}
 			}
 		},
-		{
-			"id": "Chapter 3 - Journey to Shining Rock",
+		"Chapter 3 - Journey to Shining Rock": {
 			"name": "Chapter 3 - Journey to Shining Rock",
 			"pages": {
 				"Late Night Grossip": {
@@ -109,8 +105,7 @@
 				}
 			}
 		},
-		{
-			"id": "Imperial Ostlanders",
+		"Imperial Ostlanders": {
 			"name": "Imperial Ostlanders",
 			"pages": {
 				"Imperial Ostlanders": {
@@ -131,8 +126,7 @@
 				}
 			}
 		},
-		{
-			"id": "Chapter 13 - The Empire Saved",
+		"Chapter 13 - The Empire Saved": {
 			"name": "Chapter 13 - The Empire Saved",
 			"pages": {
 				"The Empire Saved": {
@@ -173,8 +167,7 @@
 				}
 			}
 		},
-		{
-			"id": "Chapter 10 - In Sigmar's Footsteps",
+		"Chapter 10 - In Sigmar's Footsteps": {
 			"name": "Chapter 10 - In Sigmar's Footsteps",
 			"pages": {
 				"In Sigmar's Footsteps": {
@@ -199,8 +192,7 @@
 				}
 			}
 		},
-		{
-			"id": "Handouts",
+		"Handouts": {
 			"name": "Handouts",
 			"pages": {
 				"Handout 4": {
@@ -245,8 +237,7 @@
 				}
 			}
 		},
-		{
-			"id": "Triumph of the Gravelord",
+		"Triumph of the Gravelord": {
 			"name": "Triumph of the Gravelord",
 			"pages": {
 				"Triumph of the Gravelord": {
@@ -275,8 +266,7 @@
 				}
 			}
 		},
-		{
-			"id": "Chapter 2 - Chilly Reception",
+		"Chapter 2 - Chilly Reception": {
 			"name": "Chapter 2 - Chilly Reception",
 			"pages": {
 				"Chilly Reception": {
@@ -309,8 +299,7 @@
 				}
 			}
 		},
-		{
-			"id": "Introduction",
+		"Introduction": {
 			"name": "Introduction",
 			"pages": {
 				"Introduction": {
@@ -355,8 +344,7 @@
 				}
 			}
 		},
-		{
-			"id": "The Bigger They Are",
+		"The Bigger They Are": {
 			"name": "The Bigger They Are",
 			"pages": {
 				"The Bigger They Are": {
@@ -369,8 +357,7 @@
 				}
 			}
 		},
-		{
-			"id": "Chapter 9 - Altdorf to Black Fire Pass",
+		"Chapter 9 - Altdorf to Black Fire Pass": {
 			"name": "Chapter 9 - Altdorf to Black Fire Pass",
 			"pages": {
 				"To Carroburg": {
@@ -411,8 +398,7 @@
 				}
 			}
 		},
-		{
-			"id": "The Road to Blackfire Pass",
+		"The Road to Blackfire Pass": {
 			"name": "The Road to Blackfire Pass",
 			"pages": {
 				"The Road to Blackfire Pass": {
@@ -433,8 +419,7 @@
 				}
 			}
 		},
-		{
-			"id": "The Changeling",
+		"The Changeling": {
 			"name": "The Changeling",
 			"pages": {
 				"The Changeling in Empire In Ruins": {
@@ -447,8 +432,7 @@
 				}
 			}
 		},
-		{
-			"id": "Alternative Empires",
+		"Alternative Empires": {
 			"name": "Alternative Empires",
 			"pages": {
 				"But What If ... ?": {
@@ -469,8 +453,7 @@
 				}
 			}
 		},
-		{
-			"id": "The Siege of Diesdorf",
+		"The Siege of Diesdorf": {
 			"name": "The Siege of Diesdorf",
 			"pages": {
 				"The Siege of Diesdorf": {
@@ -507,8 +490,7 @@
 				}
 			}
 		},
-		{
-			"id": "Chapter 1 - Dirigible in Danger",
+		"Chapter 1 - Dirigible in Danger": {
 			"name": "Chapter 1 - Dirigible in Danger",
 			"pages": {
 				"Dirigible in Danger": {
@@ -529,8 +511,7 @@
 				}
 			}
 		},
-		{
-			"id": "Chapter 11 - Caves of Chaos",
+		"Chapter 11 - Caves of Chaos": {
 			"name": "Chapter 11 - Caves of Chaos",
 			"pages": {
 				"Caves of Chaos": {
@@ -591,8 +572,7 @@
 				}
 			}
 		},
-		{
-			"id": "Chapter 4 - An Audience with Crown Prince Wolfgang",
+		"Chapter 4 - An Audience with Crown Prince Wolfgang": {
 			"name": "Chapter 4 - An Audience with Crown Prince Wolfgang",
 			"pages": {
 				"The War Prize": {
@@ -601,8 +581,7 @@
 				}
 			}
 		},
-		{
-			"id": "Chapter 8 - Wanted! Bold Adventurers!",
+		"Chapter 8 - Wanted! Bold Adventurers!": {
 			"name": "Chapter 8 - Wanted! Bold Adventurers!",
 			"pages": {
 				"To Find Ghal Maraz": {
@@ -623,8 +602,7 @@
 				}
 			}
 		},
-		{
-			"id": "Chapter 7 - The Emergency Conclave",
+		"Chapter 7 - The Emergency Conclave": {
 			"name": "Chapter 7 - The Emergency Conclave",
 			"pages": {
 				"The Emergency Conclave": {
@@ -641,8 +619,7 @@
 				}
 			}
 		},
-		{
-			"id": "The Madcraw Clan",
+		"The Madcraw Clan": {
 			"name": "The Madcraw Clan",
 			"pages": {
 				"The Madcraw Clan": {
@@ -675,8 +652,7 @@
 				}
 			}
 		},
-		{
-			"id": "Chapter 12 - Black Fire Pass to Altdorf",
+		"Chapter 12 - Black Fire Pass to Altdorf": {
 			"name": "Chapter 12 - Black Fire Pass to Altdorf",
 			"pages": {
 				"Black Fire Pass to Altdorf": {
@@ -705,8 +681,7 @@
 				}
 			}
 		},
-		{
-			"id": "Ominous Threats",
+		"Ominous Threats": {
 			"name": "Ominous Threats",
 			"pages": {
 				"Ominous Threats": {
@@ -735,8 +710,7 @@
 				}
 			}
 		},
-		{
-			"id": "The Nordland Question",
+		"The Nordland Question": {
 			"name": "The Nordland Question",
 			"pages": {
 				"The White Wolf Reborn": {
@@ -757,8 +731,7 @@
 				}
 			}
 		},
-		{
-			"id": "Chapter 6 - The Wedding",
+		"Chapter 6 - The Wedding": {
 			"name": "Chapter 6 - The Wedding",
 			"pages": {
 				"The Day After the Parade": {
@@ -771,5 +744,5 @@
 				}
 			}
 		}
-	]
+	}
 }

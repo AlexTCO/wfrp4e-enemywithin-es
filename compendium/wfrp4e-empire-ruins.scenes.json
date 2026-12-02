@@ -1,8 +1,7 @@
 {
 	"label": "Scenes (Empire in Ruins)",
-	"entries": [
-		{
-			"id": "Shining Rock",
+	"entries": {
+		"Shining Rock": {
 			"name": "Shining Rock",
 			"drawings": {
 				"Altdorf-Middenheim Road": "Altdorf-Middenheim Road",
@@ -21,8 +20,7 @@
 				}
 			]
 		},
-		{
-			"id": "Volkshalle",
+		"Volkshalle": {
 			"name": "Volkshalle",
 			"drawings": {
 				"COURTYARD": "COURTYARD",
@@ -49,8 +47,7 @@
 				}
 			]
 		},
-		{
-			"id": "The Lost Gorge",
+		"The Lost Gorge": {
 			"name": "The Lost Gorge",
 			"drawings": {
 				"Ancient Rockfall": "Ancient Rockfall",
@@ -78,8 +75,7 @@
 				}
 			]
 		},
-		{
-			"id": "Black Fire Pass",
+		"Black Fire Pass": {
 			"name": "Black Fire Pass",
 			"drawings": {
 				"Grenztadt": "Grenztadt",
@@ -105,8 +101,7 @@
 				}
 			]
 		},
-		{
-			"id": "Wolfshügal Shrine",
+		"Wolfshügal Shrine": {
 			"name": "Wolfshügal Shrine",
 			"drawings": {
 				"1": "1",
@@ -128,8 +123,7 @@
 				}
 			]
 		},
-		{
-			"id": "Diesdorf",
+		"Diesdorf": {
 			"name": "Diesdorf",
 			"drawings": {
 				"The Down": "The Down",
@@ -156,8 +150,7 @@
 				}
 			]
 		},
-		{
-			"id": "Caves of Chaos",
+		"Caves of Chaos": {
 			"name": "Caves of Chaos",
 			"image": "modules/wfrp4e-empire-ruins/assets/maps/caves-of-chaos.webp",
 			"levels": [
@@ -166,5 +159,5 @@
 				}
 			]
 		}
-	]
+	}
 }
