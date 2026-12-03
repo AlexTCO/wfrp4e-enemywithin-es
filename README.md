@@ -4,7 +4,7 @@ Traducción al castellano, mediante **Babele**, de los módulos oficiales de la 
 
 - **El Poder tras el Trono** (*Power Behind the Throne*, `wfrp4e-pbtt`): ✅ terminado
 - **La Rata Cornuda** (*The Horned Rat*, `wfrp4e-horned-rat`): ✅ terminado
-- **Imperio en Ruinas** (*Empire in Ruins*, `wfrp4e-empire-ruins`): 🔴 pendiente
+- **Imperio en Ruinas** (*Empire in Ruins*, `wfrp4e-empire-ruins`): 🟡 en curso (faltan los diarios)
 
 Los textos siguen las ediciones oficiales en castellano de cada libro y su Compendio. La terminología de reglas (habilidades, talentos, Estados…) sigue la traducción base de [Txus5012/WFRP4e-Castellano](https://github.com/Txus5012/WFRP4e-Castellano).
 
@@ -73,23 +73,21 @@ wfrp4e-pbtt-es/
 | Tablas | 18 | ✅ Traducido |
 | Escenas | 14 (nombres y rótulos de mapas) | ✅ Traducido |
 
-### Imperio en Ruinas: 🔴 pendiente
+### Imperio en Ruinas: 🟡 en curso
 
 | Compendio | Contenido | Estado |
 |-----------|-----------|--------|
-| Diarios | 27 entradas, 150 páginas (libro y Compendio) | 🔴 Sin traducir |
-| Actores | 158 | 🔴 Sin traducir (solo las carpetas están en español) |
-| Objetos | 17 | 🔴 Sin traducir (falta reexportar con descripciones) |
-| Tablas | 16 | 🔴 Sin traducir |
-| Escenas | 7 | 🔴 Sin traducir |
+| Diarios | 27 entradas, 151 páginas (libro y Compendio) | 🟡 Introducción y Capítulos 1–3 traducidos |
+| Actores | 158 PNJ y criaturas, con biografía | ✅ Traducido (los nombres propios se mantienen) |
+| Objetos | 17 | ✅ Traducido |
+| Tablas | 16 | ✅ Traducido |
+| Escenas | 7 (nombres y rótulos de mapas) | ✅ Traducido |
 
 ---
 
 ## Pendiente
 
-- **Imperio en Ruinas:** traducir el módulo entero. El orden previsto es objetos, tablas y actores, y después los diarios capítulo a capítulo.
-- Corregir las erratas de las carpetas de actores de Imperio en Ruinas («rocha», «ominiosas», «Principe», «Conclave»).
-- Reexportar los objetos de Imperio en Ruinas con sus descripciones (ahora el fichero solo trae los nombres).
+- **Imperio en Ruinas:** traducir los diarios capítulo a capítulo (siguiente: Capítulo 4).
 
 ---
 
