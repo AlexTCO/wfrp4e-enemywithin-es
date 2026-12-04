@@ -73,11 +73,11 @@ wfrp4e-pbtt-es/
 | Tablas | 18 | ✅ Traducido |
 | Escenas | 14 (nombres y rótulos de mapas) | ✅ Traducido |
 
-### Imperio en Ruinas: 🟡 en curso
+### Imperio en Ruinas: ✅ traducido
 
 | Compendio | Contenido | Estado |
 |-----------|-----------|--------|
-| Diarios | 27 entradas, 151 páginas (libro y Compendio) | 🟡 Introducción y Capítulos 1–13 traducidos |
+| Diarios | 27 entradas, 151 páginas (libro y Compendio) | ✅ Traducido (introducción, capítulos 1–13 y Compendio completo) |
 | Actores | 158 PNJ y criaturas, con biografía | ✅ Traducido (los nombres propios se mantienen) |
 | Objetos | 17 | ✅ Traducido |
 | Tablas | 16 | ✅ Traducido |
@@ -87,7 +87,7 @@ wfrp4e-pbtt-es/
 
 ## Pendiente
 
-- **Imperio en Ruinas:** traducir los diarios capítulo a capítulo (siguiente: entradas complementarias del Compendio).
+- **Imperio en Ruinas:** revisión en Foundry de los diarios recién traducidos (Compendio, caps. 11–12).
 
 ---
 
